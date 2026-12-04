@@ -3,6 +3,9 @@ SmartATS – AI-Powered Resume Analyzer
 About:
 SmartATS is a Python-based AI resume analyzer that compares resumes with job descriptions and identifies matching and missing skills.
 
+Live Demo:
+https://smartats-9cawhtivtup2dnv7vjs58x.streamlit.app/
+
 Features:
 - PDF Resume Upload
 - Job Description Input
